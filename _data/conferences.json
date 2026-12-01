@@ -1597,7 +1597,7 @@
   {
     "name": "[ICCAD 2026](https://iccad.com/2026)",
     "type": "conference",
-    "status": "deadline_passed",
+    "status": "archived",
     "where": "San Jose, California, USA",
     "when": "Nov 8-12, 2026",
     "remarks": "- Abstract deadline: April 7, 2026\n- Author rebuttals: June 17, 2026\n- Notification: July 11, 2026\n- Camera-ready: August 24, 2026",
@@ -1641,7 +1641,7 @@
   {
     "name": "[CoRL 2026](https://www.corl.org/)",
     "type": "conference",
-    "status": "deadline_passed",
+    "status": "archived",
     "where": "Austin, Texas, USA",
     "when": "Nov 9-12, 2026",
     "remarks": "Conference on Robot Learning.\n- Abstract deadline: May 25, 2026\n- Paper submission: May 28, 2026 (AoE)",
@@ -1652,7 +1652,7 @@
   {
     "name": "[ICCD 2026](https://www.iccd-conf.com/home.html)",
     "type": "conference",
-    "status": "deadline_passed",
+    "status": "archived",
     "where": "Hong Kong SAR, China",
     "when": "Nov 16-18, 2026",
     "remarks": "44th IEEE International Conference on Computer Design.\n- Abstract registration: June 3, 2026 (AoE)\n- Full paper submission: June 10, 2026 (AoE)\n- Notification of acceptance: August 20, 2026",
@@ -1751,7 +1751,7 @@
   {
     "name": "[NG-RES 2027](https://ng-res.deib.polimi.it/index.php)",
     "type": "workshop",
-    "status": "upcoming",
+    "status": "deadline_passed",
     "where": "Glasgow, UK",
     "when": "Jan 20, 2027",
     "remarks": "8th Workshop on Next Generation Real-Time Embedded Systems, co-located with HiPEAC 2027.\n- Paper submission: November 15, 2026 (AoE)\n- Acceptance notification: December 17, 2026\n- Camera-ready: December 31, 2026",
@@ -1762,7 +1762,7 @@
   {
     "name": "[CVPR 2027](https://cvpr.thecvf.com/Conferences/2027)",
     "type": "conference",
-    "status": "upcoming",
+    "status": "deadline_passed",
     "where": "Seattle, Washington, USA",
     "when": "June 20-25, 2027",
     "remarks": "IEEE/CVF Conference on Computer Vision and Pattern Recognition 2027. Workshops and tutorials June 20-21; main conference June 22-25. All deadlines AoE (UTC-12).\n- Paper registration: November 10, 2026\n- Paper submission: November 16, 2026\n- Supplementary materials: November 23, 2026\n- Reviews released: January 25, 2027\n- Final decisions: February 25, 2027",
@@ -1773,7 +1773,7 @@
   {
     "name": "[OPERA 2026](https://2026.rtss.org/htd/opera/)",
     "type": "workshop",
-    "status": "upcoming",
+    "status": "deadline_passed",
     "where": "Yokohama, Japan",
     "when": "Dec 8, 2026",
     "remarks": "4th Workshop on OPtimization for Embedded and ReAl-time systems, at the RTSS 2026 Hot Topics Day. Submissions are rolling; the listed deadline is the camera-ready date for papers already submitted.\n- Notification: October 23, 2026 for papers already submitted, rolling for late-breaking papers\n- Camera-ready: November 20, 2026 for papers already submitted, rolling for late-breaking papers",
@@ -1784,7 +1784,7 @@
   {
     "name": "[DAC 2027](https://www.dac.com/)",
     "type": "conference",
-    "status": "upcoming",
+    "status": "deadline_passed",
     "where": "San Jose, California, USA",
     "when": "July 11-14, 2027",
     "remarks": "64th Design Automation Conference, at the San Jose Convention Center.\n- Proposal submission (special sessions, workshops, tutorials): November 16, 2026\n- Research manuscript abstract: November 11, 2026 (5 PM PST)\n- Research manuscript submission: ~~November 17, 2026~~ → November 18, 2026 (5 PM PST)\n- Research manuscript notification: March 8, 2027\n- Front-End Design Track submission: January 11, 2027",
@@ -1906,9 +1906,9 @@
     "name": "[ESWEEK 2027](https://esweek.org/)",
     "type": "conference",
     "status": "upcoming",
-    "where": "(TBD)",
-    "when": "(TBD)",
-    "remarks": "Embedded Systems Week, including EMSOFT, CASES, CODES+ISSS, MEMOCODE.\n- Deadline predicted from ESWEEK 2026; call for papers not yet announced.",
+    "where": "Long Beach, California, USA",
+    "when": "October 10-15, 2027",
+    "remarks": "Embedded Systems Week, including EMSOFT, CASES, CODES+ISSS, MEMOCODE. Dates and location confirmed by the [official website](https://esweek.org/); the published submission dates still refer to 2026.\n- Deadline predicted from ESWEEK 2026; 2027 call for papers not yet confirmed.",
     "deadline": "2027-03-30",
     "deadline_precision": "month",
     "category": "Embedded Systems"
@@ -1925,6 +1925,28 @@
     "category": "Robotics & Learning"
   },
   {
+    "name": "[ICCAD 2027](https://iccad.com/)",
+    "type": "conference",
+    "status": "upcoming",
+    "where": "(TBD)",
+    "when": "(TBD)",
+    "remarks": "IEEE/ACM International Conference on Computer-Aided Design. Location and dates for the 2027 edition not yet confirmed.\n- Deadline predicted from ICCAD 2026; call for papers not yet confirmed.",
+    "deadline": "2027-04-14",
+    "deadline_precision": "month",
+    "category": "Design Automation"
+  },
+  {
+    "name": "[CoRL 2027](https://www.corl.org/)",
+    "type": "conference",
+    "status": "upcoming",
+    "where": "(TBD)",
+    "when": "(TBD)",
+    "remarks": "Conference on Robot Learning. Location and dates for the 2027 edition not yet confirmed.\n- Deadline predicted from CoRL 2026; call for papers not yet confirmed.",
+    "deadline": "2027-05-28",
+    "deadline_precision": "month",
+    "category": "Robotics & Learning"
+  },
+  {
     "name": "[DSD 2027](https://dsd-seaa.com/)",
     "type": "conference",
     "status": "upcoming",
@@ -1932,6 +1954,17 @@
     "when": "Sep 1-3, 2027",
     "remarks": "30th Euromicro Conference on Digital System Design, co-located with SEAA 2027. Dates confirmed by the [TU Graz organizing institute](https://www.tugraz.at/en/institutes/iti/research/scientific-events/dsd-seaa-2027); call for papers not yet announced.\n- Deadline predicted from DSD 2026; call for papers not yet announced.",
     "deadline": "2027-06-01",
+    "deadline_precision": "month",
+    "category": "Design Automation"
+  },
+  {
+    "name": "[ICCD 2027](https://www.iccd-conf.com/home.html)",
+    "type": "conference",
+    "status": "upcoming",
+    "where": "(TBD)",
+    "when": "(TBD)",
+    "remarks": "IEEE International Conference on Computer Design. Location and dates for the 2027 edition not yet confirmed.\n- Deadline predicted from ICCD 2026; call for papers not yet confirmed.",
+    "deadline": "2027-06-10",
     "deadline_precision": "month",
     "category": "Design Automation"
   },
